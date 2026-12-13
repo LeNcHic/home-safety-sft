@@ -5,7 +5,7 @@
 | Этап | Материалы | Отчёт |
 |---|---|---|
 | РК1 · SFT | [Данные](data/v1/) и [обучение QLoRA](notebooks/) | [PDF](report.pdf) · [Markdown](report.md) |
-| РК2 · DPO | [Инструкция и результаты](rk2/) · [ноутбук Colab](rk2/rk2_colab.ipynb) | [PDF](rk2/report.pdf) · [Markdown](rk2/report.md) |
+| РК2 · DPO | [Инструкция и результаты](rk2/) · [ноутбук Colab](rk2/rk2_colab.ipynb) · [веса](https://github.com/LeNcHic/home-safety-sft/releases/tag/rk2) | [PDF](rk2/report.pdf) · [Markdown](rk2/report.md) |
 | Защита | [Выводы и план экспериментов](rk2/report.md#вывод-и-план-к-защите) | |
 
 В РК2 обучение продолжено с адаптера SFT 2e-5 из РК1. На 80 тестовых вопросах DPO выиграла 15 сравнений, SFT — 35. В 30 случаях выбор судьи изменился при перестановке ответов. [Результаты по вопросам](rk2/results/test-comparison/paired_metrics.csv)
@@ -97,12 +97,14 @@ python3 src/finalize_evaluation.py --output-dir results/repro_metrics
 
 ## Веса
 
-Оба адаптера сохранены в safetensors. Большие файлы исключены из Git;
-их размеры, SHA256 и поля ссылок находятся в [реестре](artifacts/release_manifest.json).
-Архивы подготовлены локально в `artifacts/release/`, ссылки ещё не опубликованы.
-После загрузки ZIP в GitHub Release нужно добавить реальные ссылки в реестр
-и проверить скачивание. Распакованная папка `adapter` передаётся параметру
-`--adapter` скрипта `src/evaluate_model.py`.
+В [релизе РК2](https://github.com/LeNcHic/home-safety-sft/releases/tag/rk2) доступны два архива с весами LoRA в формате safetensors.
+
+- [SFT 2e-5](https://github.com/LeNcHic/home-safety-sft/releases/download/rk2/home-safety-lora-lr2e5.zip) — исходный адаптер РК1 для запуска ноутбука РК2.
+- [DPO](https://github.com/LeNcHic/home-safety-sft/releases/download/rk2/home-safety-dpo.zip) — адаптер после обучения на 53 парах.
+
+[Контрольные суммы](rk2/artifacts/SHA256SUMS) · [Реестр архивов РК1](artifacts/release_manifest.json)
+
+Для оценки SFT передайте распакованную папку `adapter` параметру `--adapter` скрипта `src/evaluate_model.py`.
 
 Для пересборки архива Colab укажите новый файл:
 

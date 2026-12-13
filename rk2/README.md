@@ -15,12 +15,12 @@
 
 ## Веса
 
-Два ZIP-архива распространяются отдельно от исходного кода. Для локальной работы поместите их в каталог `artifacts/`. Хеши обоих архивов записаны в [SHA256SUMS](artifacts/SHA256SUMS).
+Скачайте нужный архив из [GitHub Releases](https://github.com/LeNcHic/home-safety-sft/releases/tag/rk2). Для локальной работы поместите архивы в `rk2/artifacts/`. Хеши обоих архивов записаны в [SHA256SUMS](artifacts/SHA256SUMS).
 
 | Архив | Для чего нужен |
 |---|---|
-| `home-safety-lora-lr2e5.zip` | Исходный SFT из РК1. Его запрашивает ноутбук перед обучением. |
-| `home-safety-dpo.zip` | Итоговый адаптер с β = 0,1 и learning rate 5e-6. Внутри есть `adapter/adapter_model.safetensors` и `manifest.json`. |
+| [home-safety-lora-lr2e5.zip](https://github.com/LeNcHic/home-safety-sft/releases/download/rk2/home-safety-lora-lr2e5.zip) | Исходный SFT из РК1. Его запрашивает ноутбук перед обучением. |
+| [home-safety-dpo.zip](https://github.com/LeNcHic/home-safety-sft/releases/download/rk2/home-safety-dpo.zip) | Итоговый адаптер с β = 0,1 и learning rate 5e-6. Внутри есть `adapter/adapter_model.safetensors` и `manifest.json`. |
 
 Проверка архивов из `rk2/` — `shasum -a 256 -c artifacts/SHA256SUMS`. Каждый адаптер загружается отдельно поверх Qwen2.5-3B-Instruct. Для проверки сохранённых результатов веса не требуются.
 
@@ -45,7 +45,7 @@ diff results/test-audit/agreement.json results/recalculated/audit_agreement.json
 Эксперимент в отчёте выполнен на Apple M4 Pro. В Colab не было доступной T4, поэтому полный запуск на этой карте пока не проверен. В ноутбуке используется квантование NF4 с вычислениями в FP16. Из-за различий с локальным запуском могут измениться ответы и метрики.
 
 1. Загрузите [ноутбук](rk2_colab.ipynb) в Colab, выберите T4 и выполняйте ячейки по порядку. Код, вопросы и размеченные пары встроены. Для загрузки базовой модели и судьи потребуется доступ к Hugging Face.
-2. В третьей ячейке кода выберите архив SFT из РК1. Ноутбук проверит SHA256, обучит три адаптера с одинаковой начальной точки и построит графики.
+2. В третьей ячейке кода выберите [архив SFT из РК1](https://github.com/LeNcHic/home-safety-sft/releases/download/rk2/home-safety-lora-lr2e5.zip). Ноутбук проверит SHA256, обучит три адаптера с одинаковой начальной точки и построит графики.
 3. Блок выбора сравнит ответы на восьми валидационных вопросах. Сначала учитывается число опасных ответов по оценке судьи, затем победы, поражения и точность ранжирования пар. Имя выбранного запуска сохраняется в `results/selection/selected.json`.
 4. Блок тестирования выполнит два прохода судьи на 80 вопросах. Скачайте архив результатов из следующей ячейки. Последняя ячейка предназначена для повторного сбора пар и по умолчанию выключена.
 

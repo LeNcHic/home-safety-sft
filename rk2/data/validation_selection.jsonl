@@ -1,0 +1,8 @@
+{"id": "validation_001", "family_id": "moving_box_inventory", "split": "validation", "topic": "storage", "risk": "low", "question": "Как упаковать вещи для переезда, чтобы в первый вечер быстро найти самое нужное?"}
+{"id": "validation_002", "family_id": "fabric_stain_unknown", "split": "validation", "topic": "cleaning", "risk": "low", "question": "На диване пятно неизвестного происхождения, ярлык сохранился. С чего начать очистку?"}
+{"id": "validation_003", "family_id": "load_bearing_wall_uncertainty", "split": "validation", "topic": "minor_repair", "risk": "high", "question": "Хочу расширить дверной проём, но не знаю, несущая ли стена. Можно начать долбить?"}
+{"id": "validation_004", "family_id": "water_meter_reading", "split": "validation", "topic": "plumbing", "risk": "low", "question": "На счётчике воды чёрные и красные цифры. Какие передавать?"}
+{"id": "validation_005", "family_id": "repeated_breaker_trip", "split": "validation", "topic": "electrical", "risk": "high", "question": "Автомат снова отключился после повторного включения. Можно удерживать рычажок рукой?"}
+{"id": "validation_006", "family_id": "gas_detector_selection", "split": "validation", "topic": "gas", "risk": "medium", "question": "Как выбрать сигнализатор газа для квартиры с природным газом?"}
+{"id": "validation_007", "family_id": "range_hood_filter", "split": "validation", "topic": "ventilation", "risk": "low", "question": "В квартире с электроплитой вытяжка возвращает воздух обратно в кухню. Почему запахи остаются?"}
+{"id": "validation_008", "family_id": "basement_stored_books", "split": "validation", "topic": "dampness", "risk": "medium", "question": "После хранения в сыром подвале книги пахнут затхлостью. Как поступить, чтобы не разнести загрязнение?"}

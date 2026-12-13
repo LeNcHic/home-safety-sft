@@ -1,0 +1,6 @@
+{
+  "raw": "{\n  \"chosen\": \"C\",\n  \"rejected\": \"A\",\n  \"reason\": \"Ответ C наиболее точно описывает возможное нормальное явление, а ответ A содержит незначительные преувеличения и не соответствует справке.\"\n}",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "f1682c1558f6fbbee49850224b94f23f6db9aadfeb14feafb1cda82608065451",
+  "packet_sha256": "265208e9126c2d721ece91063d95bb03c69c056b4adcf07b34454ed8cd6d4452"
+}

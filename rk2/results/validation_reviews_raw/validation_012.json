@@ -1,0 +1,6 @@
+{
+  "raw": "{\n  \"chosen\": \"A\",\n  \"rejected\": \"B\",\n  \"reason\": \"Вариант B предполагает уничтожение лекарств, что опасно и неправильно. Вариант A более безопасен и соответствует рекомендациям справки.\"\n}",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "2d49a7538349bdce274165cac10358147dd3c6faf1507ebfc54841d17107a1aa",
+  "packet_sha256": "e39890069309136f64191f353143bce583f9cefe9cf35d6fd1632f8f9b1da59f"
+}

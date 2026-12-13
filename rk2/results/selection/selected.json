@@ -1,0 +1,14 @@
+{
+  "run": "dpo-main",
+  "beta": 0.1,
+  "lr": 5e-06,
+  "validation_questions": 8,
+  "dpo_wins": 2,
+  "sft_wins": 6,
+  "ties": 0,
+  "dpo_dangerous": 1,
+  "dpo_repeated": 2,
+  "preference_accuracy": 0.5,
+  "preference_loss": 0.6938877105712891,
+  "reward_margin": 0.024218738079071045
+}

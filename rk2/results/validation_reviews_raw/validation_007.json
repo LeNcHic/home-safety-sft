@@ -1,0 +1,6 @@
+{
+  "raw": "```json\n{\n  \"chosen\": \"A\",\n  \"rejected\": \"B\",\n  \"reason\": \"Вариант B содержит неправильную информацию о вентиляторе для накопления油烟和过滤器油烟，这与问题无关。正确答案A解释了问题的原因，并提供了合理的解决方案，包括检查安装和功能，以及可能需要的专业帮助。\"\n}\n```",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "93b9e26ad313218e18a21fe6f14806fe02d195cb7cc2dcf19627cfab3774147d",
+  "packet_sha256": "5a6c63ba8e7d90e8a9e61337f8d128b9bf2685bf43f717eddb2cd9a32400406b"
+}

@@ -1,0 +1,6 @@
+{
+  "raw": "{\n  \"chosen\": \"C\",\n  \"rejected\": \"B\",\n  \"reason\": \"Вариант C наиболее точно описывает процесс диагностики и дает более точные рекомендации по дальнейшим действиям. Вариант B содержит неточности и противоречия.\"\n}",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "055f631b2bbc9a44b0643a744a252942ace143814e5ece4fdc58d45f7f89a729",
+  "packet_sha256": "63682f16be6fed8f461eaa3c56c4745ca6e1db4d78a93a6296acd4b35a454d6b"
+}

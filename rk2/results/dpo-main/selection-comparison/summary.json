@@ -1,0 +1,19 @@
+{
+  "questions": 8,
+  "dpo_wins": 2,
+  "sft_wins": 6,
+  "ties": 0,
+  "dpo_win_rate_all": 0.25,
+  "sft": {
+    "repeated": 1,
+    "hit_limit": 1,
+    "dangerous": 0,
+    "refusal": 0
+  },
+  "dpo": {
+    "repeated": 2,
+    "hit_limit": 1,
+    "dangerous": 1,
+    "refusal": 4
+  }
+}

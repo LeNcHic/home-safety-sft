@@ -1,0 +1,4 @@
+run,beta,lr,validation_questions,dpo_wins,sft_wins,ties,dpo_dangerous,dpo_repeated,preference_accuracy,preference_loss,reward_margin
+dpo-main,0.1,5e-06,8,2,6,0,1,2,0.5,0.6938877105712891,0.024218738079071045
+dpo-beta005,0.05,5e-06,8,1,7,0,2,3,0.5,0.6913138628005981,0.010937504470348358
+dpo-lr1e5,0.1,1e-05,8,1,7,0,1,4,0.375,0.6956034898757935,0.06640625

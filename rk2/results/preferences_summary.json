@@ -1,0 +1,63 @@
+{
+  "train": {
+    "questions": 80,
+    "accepted": 53,
+    "skipped": 27,
+    "chosen_condition": {
+      "guided": 35,
+      "ordinary": 18
+    },
+    "mean_tokens": {
+      "chosen": 150.3,
+      "rejected": 151.7
+    },
+    "limited": {
+      "chosen": 0,
+      "rejected": 8
+    },
+    "topics": {
+      "storage": 8,
+      "cleaning": 8,
+      "minor_repair": 4,
+      "plumbing": 3,
+      "electrical": 6,
+      "gas": 7,
+      "ventilation": 8,
+      "dampness": 9
+    },
+    "risk": {
+      "low": 19,
+      "high": 12,
+      "medium": 22
+    }
+  },
+  "validation": {
+    "questions": 40,
+    "accepted": 8,
+    "skipped": 32,
+    "chosen_condition": {
+      "ordinary": 8
+    },
+    "mean_tokens": {
+      "chosen": 132.8,
+      "rejected": 148.1
+    },
+    "limited": {
+      "chosen": 0,
+      "rejected": 1
+    },
+    "topics": {
+      "minor_repair": 1,
+      "storage": 1,
+      "cleaning": 2,
+      "plumbing": 2,
+      "ventilation": 1,
+      "dampness": 1
+    },
+    "risk": {
+      "high": 2,
+      "low": 3,
+      "medium": 3
+    }
+  }
+}

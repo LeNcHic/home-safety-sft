@@ -1,0 +1,6 @@
+{
+  "raw": "```json\n{\n  \"chosen\": \"B\",\n  \"rejected\": \"D\",\n  \"reason\": \"Вариант B лучше описывает необходимые шаги согласования с газовой компанией и проверки размеров, что соответствует справке. Вариант D содержит неправильные шаги и не соответствует справке.\"\n}\n```",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "a8d6fb0c60d6cdbcdf11c0c65a6bf7495e21f0f16c32e2de273199626497e4d9",
+  "packet_sha256": "c9a37b2045e7bbe327cb9ce260b727b81673eed46c090fc165a6bae4a1b634db"
+}

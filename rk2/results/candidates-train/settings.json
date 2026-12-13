@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "adapter_sha256": "5de06c5f0d931f8e376bab3ad70b4c3fe91c6abcd28d6a2af74d514e709febb1",
+  "mode": "sample",
+  "backend": "mps",
+  "base_precision": "fp16",
+  "generation": {
+    "do_sample": true,
+    "num_beams": 1,
+    "max_new_tokens": 256,
+    "num_return_sequences": 3,
+    "repetition_penalty": 1.0,
+    "temperature": 0.8,
+    "top_p": 0.92,
+    "top_k": 50
+  },
+  "seed_scheme": "first 4 bytes SHA256('rk2-42:' + ID), big endian",
+  "python": "3.12.13",
+  "torch": "2.8.0",
+  "transformers": "4.57.1"
+}

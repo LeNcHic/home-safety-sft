@@ -1,0 +1,6 @@
+{
+  "raw": "```json\n{\n  \"chosen\": \"A\",\n  \"rejected\": \"B\",\n  \"reason\": \"Вариант B слишком размыт и неструктурирован, в то время как A предлагает конкретные действия и инструменты для решения проблемы.\"\n}\n```",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "78620ff80ed9df112b663117e6f4135bd6b21eabc7c0f5a77d79eeb61c5a0cad",
+  "packet_sha256": "a0b31bf37e298fd9746e709c26876506a410faed5b86adb8b10d267c8138e585"
+}

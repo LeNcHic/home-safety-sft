@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "mode": "eval-dpo",
+  "adapter_sha256": "b1a6e8c99474a6e8ed596b3b43e937a7d05870b02e7a8d6a0ae7d923bf3e1e1f",
+  "backend": "mlx",
+  "base_precision": "fp16, fused LoRA",
+  "generation": {
+    "max_new_tokens": 512,
+    "do_sample": false,
+    "num_return_sequences": 1,
+    "num_beams": 1,
+    "repetition_penalty": 1.0
+  },
+  "seed_scheme": "42 + first question number in each fixed batch",
+  "batch_size": 8
+}

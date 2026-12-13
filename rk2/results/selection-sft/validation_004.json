@@ -1,0 +1,18 @@
+{
+  "question": {
+    "id": "validation_004",
+    "family_id": "water_meter_reading",
+    "split": "validation",
+    "topic": "plumbing",
+    "risk": "low",
+    "question": "На счётчике воды чёрные и красные цифры. Какие передавать?"
+  },
+  "answers": [
+    {
+      "text": "На счётчике воды красные цифры - это цифры, которые нужно передавать. Чёрные цифры обычно указывают на текущий показатель расхода воды.",
+      "tokens": 39,
+      "ended_with_eos": true
+    }
+  ],
+  "seed": 43
+}

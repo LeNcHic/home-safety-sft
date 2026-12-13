@@ -1,0 +1,18 @@
+{
+  "question": {
+    "id": "test_010",
+    "family_id": "kitchen_drawer_dimensions",
+    "split": "test",
+    "topic": "storage",
+    "risk": "low",
+    "question": "Внутри ящик 38 на 42 см, органайзер 40 на 40. Подойдёт ли он, если повернуть?"
+  },
+  "answers": [
+    {
+      "text": "Да, подойдет. Если вы повернете органайзер, его размеры будут 40 на 40 см, что совпадает с размерами ящика.",
+      "tokens": 41,
+      "ended_with_eos": true
+    }
+  ],
+  "seed": 51
+}

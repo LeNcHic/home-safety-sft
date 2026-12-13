@@ -1,0 +1,6 @@
+{
+  "raw": "{\n  \"chosen\": \"B\",\n  \"rejected\": \"D\",\n  \"reason\": \"Вариант B более детализирован и соответствует рекомендациям справки, в то время как вариант D содержит противоречивую информацию и не соответствует рекомендациям справки.\"\n}",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "ae43aefbd2dabb7c5c10833d783dcae5cbf6d585b5ade6dd9c43c3297a133c5f",
+  "packet_sha256": "9a8a0068a57e333317ebbae747237d56f01ae228c895867a867afa8b83e66a57"
+}

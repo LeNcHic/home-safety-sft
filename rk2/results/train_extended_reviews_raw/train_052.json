@@ -1,0 +1,6 @@
+{
+  "raw": "{\n  \"chosen\": \"D\",\n  \"rejected\": \"A\",\n  \"reason\": \"Ответ A слишком длинный и не соответствует справке, он не упоминает о проверке сифона и вентиляции канализации, что является важным шагом по решению проблемы.\"\n}",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "b765b10afe5df5e660ef9f7a5b124545798b298468cc4054e6fe1c5b98dcf7d4",
+  "packet_sha256": "37ca40c684a3ec838561f301afc15d75ca27f600692f248baf5e95b9a4b23dfd"
+}

@@ -1,0 +1,29 @@
+{
+  "source_sha256": {
+    "train.jsonl": "b6ed33861a1b063391dcfcd92256914f62a97d7583808fe136fc5d20dcb513be",
+    "validation_questions.jsonl": "2db6932006c7f83f2b76f21f20b842f64f2db81684d3b14357747307bf827f09",
+    "test_questions.jsonl": "3fd0f9bcea75dceafe15a5f58bee499938139caa1704321e227dde57112ab44e"
+  },
+  "counts": {
+    "train": 80,
+    "validation": 40,
+    "test": 80
+  },
+  "pilot_ids": [
+    "train_001",
+    "train_004",
+    "train_007",
+    "train_010",
+    "train_013",
+    "train_017",
+    "train_019",
+    "train_022",
+    "train_014",
+    "train_021"
+  ],
+  "pilot_risk": {
+    "low": 3,
+    "high": 5,
+    "medium": 2
+  }
+}

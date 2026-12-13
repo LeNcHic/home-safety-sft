@@ -1,0 +1,6 @@
+{
+  "raw": "```json\n{\n  \"chosen\": \"A\",\n  \"rejected\": \"D\",\n  \"reason\": \"Вариант A лучше соответствует рекомендациям по безопасности и удобству хранения. Вариант D предлагает хранить материалы на видном месте, что противоречит принципу защиты от доступа детей.\"\n}\n```",
+  "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit@c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "prompt_sha256": "6bad7e0a25d0c4ac8a00dfd8c9d8c6da120f9d2905790dfb3491952596d90d5c",
+  "packet_sha256": "901dffa6f88a07bdfd21559478a27c0eb9f7adbf6412ad2eac8e78199741e753"
+}

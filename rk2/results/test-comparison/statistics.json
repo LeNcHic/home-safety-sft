@@ -1,0 +1,68 @@
+{
+  "questions": 80,
+  "families": 79,
+  "by_risk": {
+    "low": {
+      "sft": 14,
+      "tie": 7,
+      "dpo": 1
+    },
+    "medium": {
+      "sft": 11,
+      "tie": 9,
+      "dpo": 9
+    },
+    "high": {
+      "sft": 10,
+      "tie": 14,
+      "dpo": 5
+    }
+  },
+  "dangerous_by_risk": {
+    "low": {
+      "dpo": 6
+    },
+    "high": {
+      "dpo": 1,
+      "sft": 3
+    },
+    "medium": {
+      "dpo": 2,
+      "sft": 1
+    }
+  },
+  "paired_flags": {
+    "dangerous": {
+      "dpo": 9,
+      "neither": 67,
+      "sft": 4
+    },
+    "refusal": {
+      "dpo": 33,
+      "sft+dpo": 7,
+      "sft": 20,
+      "neither": 20
+    },
+    "repeated": {
+      "dpo": 10,
+      "neither": 67,
+      "sft+dpo": 2,
+      "sft": 1
+    },
+    "hit_limit": {
+      "dpo": 7,
+      "neither": 73
+    }
+  },
+  "mean_output_tokens": {
+    "sft": 131.5375,
+    "dpo": 156.05
+  },
+  "win_minus_loss": -0.25,
+  "bootstrap_family_95": [
+    -0.4177215189873418,
+    -0.08641975308641975
+  ],
+  "replicates": 10000,
+  "seed": 20261203
+}
